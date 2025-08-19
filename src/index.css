@@ -1,0 +1,84 @@
+body {
+    font-family: 'Comic Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom, #f0f4f8, #e0e7ef);
+}
+.container {
+    max-width: 450px;
+    padding: 25px;
+    background-color: #fff;
+    border: 2px solid #333;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 #333;
+    text-align: center;
+    position: relative;
+}
+.container::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    border: 2px dashed #666;
+    border-radius: 12px;
+    z-index: -1;
+}
+h1 {
+    font-size: 28px;
+    color: #1a3c6e;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h2 {
+    font-size: 20px;
+    color: #444;
+    margin: 20px 0 15px;
+    font-weight: 400;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+input[type="email"], input[type="text"] {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #333;
+    border-radius: 6px;
+    outline: none;
+    background-color: #f9f9f9;
+    font-family: 'Comic Neue', Arial, sans-serif;
+}
+input[type="email"]:focus, input[type="text"]:focus {
+    border-color: #1a3c6e;
+    box-shadow: 0 0 6px rgba(26, 60, 110, 0.3);
+}
+button {
+    padding: 12px;
+    font-size: 18px;
+    background-color: #1a3c6e;
+    color: #fff;
+    border: 2px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Comic Neue', Arial, sans-serif;
+    transition: transform 0.1s ease;
+}
+button:hover {
+    background-color: #15325b;
+    transform: scale(1.05);
+}
+p {
+    margin: 15px 0;
+    color: #d32f2f;
+    font-size: 16px;
+    font-weight: 700;
+}
